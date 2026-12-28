@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Kudzai%20Zhuwaki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20tech%20that%20matters%20%E2%80%94%20from%20Zimbabwe%20to%20the%20world&descSize=16&descAlignY=55&descColor=8b949e" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Kudzai%20Zhuwaki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%E2%80%94%20Building%20intelligent%20systems%20from%20Zimbabwe&descSize=16&descAlignY=55&descColor=8b949e" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;AI+%2F+ML+Engineer;Hackathon+Builder;Offline-First+Advocate;Problem+Solver+%F0%9F%87%BF%F0%9F%87%BC)](https://github.com/KudzaiNovae)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=AI+Engineer;Building+Intelligent+Systems;RAG+%7C+LLMs+%7C+NLP+%7C+Computer+Vision;Hackathon+Builder;Offline-First+Advocate+%F0%9F%87%BF%F0%9F%87%BC)](https://github.com/KudzaiNovae)
 
 <a href="https://linkedin.com/in/kudzai-zhuwaki"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/KudzaiNovae"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="mailto:kudzai@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/>
 
@@ -20,8 +19,10 @@
 
 ```text
   Location  :  Harare, Zimbabwe
-  Focus     :  AI / ML  ·  Full Stack  ·  Civic Tech  ·  FinTech
-  Mission   :  Building tools that work in the real conditions people face —
+  Role      :  AI Engineer
+  Focus     :  RAG · LLMs · NLP · OCR · Computer Vision · Agentic AI
+  Stack     :  Python · FastAPI · LangChain · HuggingFace · Docker
+  Mission   :  Building intelligent systems that work in real-world conditions —
                unreliable connectivity, limited infrastructure, gaps in services.
   Motto     :  "If it doesn't work offline, it doesn't work for Africa."
 ```
@@ -31,6 +32,20 @@
 ## Featured Projects
 
 > _Hackathon entries, production apps, and passion projects — all built to solve real problems._
+
+<div align="center">
+
+### ⭐ [ARTEX Arsenal Kit](https://github.com/KudzaiNovae/artex-arsenal-kit)
+**Offensive-security upgrade kit — bundled with the ARTEX autonomous LLM pentest platform**
+
+53 authorized-pentest skills · 33 custom recon/exploitation tools · MCP presets · C2 adapters · Sigma/Suricata/MISP/ATT&CK detection content · hardening rules · cross-platform installer.
+_Agentic AI applied to security — authorized engagements only._
+
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/LLM_Agents-412991?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/License-AGPL--3.0-0d1117?style=flat-square"/>
+
+</div>
+
+<br/>
 
 <table>
 <tr>
@@ -173,7 +188,7 @@ Job posting, applicant tracking, and hiring workflow management.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,fastapi,flask,spring,docker,git,linux,postgres,sqlite,vscode&perline=7" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,java,js,html,css,fastapi,flask,docker,git,linux,postgres,vscode&perline=7" />
 
 </div>
 
@@ -182,11 +197,15 @@ Job posting, applicant tracking, and hiring workflow management.
 <table align="center">
 <tr>
 <td align="center"><b>AI / ML</b></td>
-<td>RAG · LLM Integration · OCR · NLP · Document Processing</td>
+<td>RAG · LLM Agents · OCR · NLP · Computer Vision · HuggingFace · LangChain</td>
 </tr>
 <tr>
 <td align="center"><b>Backend</b></td>
-<td>FastAPI · Flask · Spring Boot · REST APIs · SSE · WebSockets</td>
+<td>FastAPI · Flask · REST APIs · SSE · WebSockets · Microservices</td>
+</tr>
+<tr>
+<td align="center"><b>Data</b></td>
+<td>PostgreSQL · SQLite · Vector DBs · Document Processing · ETL</td>
 </tr>
 <tr>
 <td align="center"><b>Frontend</b></td>
@@ -198,7 +217,7 @@ Job posting, applicant tracking, and hiring workflow management.
 </tr>
 <tr>
 <td align="center"><b>Principles</b></td>
-<td>Offline-first · Mobile-first · Real-time · Low-bandwidth Optimized</td>
+<td>Offline-first · Mobile-first · Real-time · Low-bandwidth · Edge AI</td>
 </tr>
 </table>
 
